@@ -4,8 +4,8 @@
 con nuestra distribución de teclado.
 
 1. Cargamos el scketch **maper.ino**
-2. Abrimos la consola serial y escribimos por consola aquellos carácteres no coincidentes, esta nos devolverá la posición correspondiente en el array _asciimap.
-3. ahora abrimos el archivo del idioma correspondiente: *es_es.h* en la ruta:
+2. Abrimos la consola serial y escribimos por consola aquellos carácteres no coincidentes, esta nos devolverá la posición correspondiente en el array **_asciimap**.
+3. ahora abrimos el archivo del idioma correspondiente: **es_es.h** en la ruta:
 * **C:\Users\usuario\Documents\Arduino\libraries\Arduino_keyboard_LBDL\src**
 * Y buscamos la posición en la cual debería coincidir, ejemplo:
 * **0x2e,             // ¡      [173]  posicion 173**
