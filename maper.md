@@ -14,3 +14,4 @@ con nuestra distribución de teclado.
 * por ejemplo para el carácter **¡** la consola serial en el maper nos devolvió el 161 pero debería de estar en el 173.
 *     case 161: // ¡
 *      in=173;
+De este modo se realizxará la sustitución correspondiente.
